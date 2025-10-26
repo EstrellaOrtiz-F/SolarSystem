@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <%- include("partials/head.ejs") %>
+</head>
+
+<body>
+
+    <%- include("partials/nav.ejs") %>
+
+    <h2> <%=planet_name%> </h2>
+
+
+    Decription: <%=planetInfo.description%><br>
+    Definition: <%=planetInfo.def%><br>
+     Moons: <%=planetInfo.moons%><br>
+    Distance From the Sun: <%=planetInfo. distanceFromSun%><br>
+    Year Length: <%=planetInfo.yearLength%><br>
+    Radius: <%=planetInfo.radius%><br>
+    One Earth Day: <%=planetInfo. oneEarthDay%>
+
+      
+        <!-- image: 'https://solarsystem.nasa.gov/system/stellar_items/image_files/90_feature_1600x900_4.jpg',
+        distanceFromSun: '2.782 billion miles',
+        yearLength: '60190 Earth Days',
+        description: 'Dark, cold and whipped by supersonic winds, ice giant Neptune is the eighth and most distant planet in our solar system. More than 30 times as far from the Sun as Earth, Neptune is the only planet in our solar system not visible to the naked eye. In 2011 Neptune completed its first 165-year orbit since its discovery in 1846. Neptune is so far from the Sun that high noon on the big blue planet would seem like dim twilight to us. The warm light we see here on our home planet is roughly 900 times as bright as sunlight on Neptune.',
+        radius: 15299.4,
+        websiteLink: 'https://solarsystem.nasa.gov/planets/neptune/overview/',
+        oneEarthDay: '16 hours',
+        moons: 14 -->
+
+    <br>
+    <img src="<%=planetInfo.image %>" width="300">
+
+    
+
+
+</body>
+
+<footer>
+    <%- include("partials/footer.ejs") %>
+</footer>
+
+</html>
